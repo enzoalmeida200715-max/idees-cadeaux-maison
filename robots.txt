@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://enzoalmeida200715-max.github.io/idees-cadeaux-maison/sitemap.xml
